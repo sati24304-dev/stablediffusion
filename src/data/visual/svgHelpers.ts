@@ -3,6 +3,9 @@ export const SKIN = '#FFE6CE';
 export const HAIR = '#8A5A40';
 export const HAIR_DARK = '#6A422C';
 export const HAIR_HI = '#B27E5E';
+export const MALE_HAIR = '#4E433E';
+export const MALE_HAIR_DARK = '#332B28';
+export const MALE_HAIR_HI = '#7A6C65';
 
 export function svgWrap(inner: string, bg = '#FFF9EE'): string {
   return `<svg viewBox="0 0 80 80" width="80" height="80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -27,6 +30,30 @@ export function hairBase(backHair: string, frontHair: string): string {
     ${frontHair}
   `,
     '#FFF8F2'
+  );
+}
+
+/** Shared base face for male & expressive anime hairstyle cards */
+export function maleHairBase(backHair: string, frontHair: string, bg = '#F4F7FB', hideEyes = false): string {
+  const eyesMarkup = hideEyes
+    ? ''
+    : `<path d="M30 37 L37 38 M50 37 L43 38" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="34" cy="42" r="1.9" fill="${INK}"/>
+    <circle cx="46" cy="42" r="1.9" fill="${INK}"/>`;
+  return svgWrap(
+    `
+    ${backHair}
+    <path d="M24 66 C26 57 54 57 56 66 L58 75 L22 75 Z" fill="#B8CCE0" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M34 59 L40 66 L46 59" fill="none" stroke="${INK}" stroke-width="1.7" stroke-linejoin="round"/>
+    <rect x="35" y="51" width="10" height="10" rx="3" fill="${SKIN}" stroke="${INK}" stroke-width="1.8"/>
+    <circle cx="24" cy="42" r="3.2" fill="${SKIN}" stroke="${INK}" stroke-width="1.8"/>
+    <circle cx="56" cy="42" r="3.2" fill="${SKIN}" stroke="${INK}" stroke-width="1.8"/>
+    <path d="M25 38 C25 26 55 26 55 38 C55 48 49 55 40 56 C31 55 25 48 25 38 Z" fill="${SKIN}" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+    ${eyesMarkup}
+    <path d="M36.5 48.5 Q40 50.5 43.5 48.5" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linecap="round"/>
+    ${frontHair}
+  `,
+    bg
   );
 }
 

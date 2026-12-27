@@ -1188,6 +1188,179 @@ export const ACCESSORY_ITEMS: VisualTagItem[] = [
     ),
   },
   {
+    id: 'ac_zettai_ryouiki',
+    tag: 'zettai ryouiki',
+    ja: '絶対領域',
+    readings: ['ぜったいりょういき', '絶対領域', 'ニーハイ', 'ミニスカート', 'zettai ryouiki'],
+    visualCategory: 'accessory',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M24 30 L37 30 L36 46 L25 46 Z" fill="${SKIN}" stroke="${INK}" stroke-width="1.8"/>
+      <path d="M43 30 L56 30 L55 46 L44 46 Z" fill="${SKIN}" stroke="${INK}" stroke-width="1.8"/>
+      <path d="M20 14 L60 14 L65 32 L15 32 Z" fill="#3B4D6B" stroke="${INK}" stroke-width="2.1" stroke-linejoin="round"/>
+      <line x1="32" y1="14" x2="29" y2="32" stroke="${INK}" stroke-width="1.5"/>
+      <line x1="48" y1="14" x2="51" y2="32" stroke="${INK}" stroke-width="1.5"/>
+      <path d="M25 45 L36 45 L35 67 L26 67 Z" fill="#2A2D36" stroke="${INK}" stroke-width="2"/>
+      <path d="M44 45 L55 45 L54 67 L45 67 Z" fill="#2A2D36" stroke="${INK}" stroke-width="2"/>
+      <line x1="25" y1="49" x2="36" y2="49" stroke="#FFFDF8" stroke-width="1.8"/>
+      <line x1="44" y1="49" x2="55" y2="49" stroke="#FFFDF8" stroke-width="1.8"/>
+    `,
+      '#FCEFF4'
+    ),
+  },
+  {
+    id: 'ac_garter_straps',
+    tag: 'garter straps',
+    ja: 'ガーターベルト',
+    readings: ['がーたーべると', 'ガーター', 'ニーハイ', 'garter straps', 'garter belt'],
+    visualCategory: 'accessory',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <rect x="20" y="16" width="40" height="8" rx="3" fill="#2F2636" stroke="${INK}" stroke-width="2"/>
+      <path d="M25 24 L37 24 L36 44 L26 44 Z" fill="${SKIN}" stroke="${INK}" stroke-width="1.6"/>
+      <path d="M43 24 L55 24 L54 44 L44 44 Z" fill="${SKIN}" stroke="${INK}" stroke-width="1.6"/>
+      <line x1="31" y1="24" x2="31" y2="45" stroke="#2F2636" stroke-width="2.6"/>
+      <line x1="49" y1="24" x2="49" y2="45" stroke="#2F2636" stroke-width="2.6"/>
+      <rect x="25" y="44" width="12" height="22" fill="#2F2636" stroke="${INK}" stroke-width="2"/>
+      <rect x="43" y="44" width="12" height="22" fill="#2F2636" stroke="${INK}" stroke-width="2"/>
+      <circle cx="31" cy="44" r="2.2" fill="#E3557A"/>
+      <circle cx="49" cy="44" r="2.2" fill="#E3557A"/>
+    `,
+      '#F7EFF8'
+    ),
+  },
+  {
+    id: 'ac_fishnets',
+    tag: 'fishnets',
+    ja: '網タイツ',
+    readings: ['あみたいつ', 'フィッシュネット', 'タイツ', 'fishnets'],
+    visualCategory: 'accessory',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M24 16 L36 16 L35 64 L25 64 Z" fill="${SKIN}" stroke="${INK}" stroke-width="2"/>
+      <path d="M44 16 L56 16 L55 64 L45 64 Z" fill="${SKIN}" stroke="${INK}" stroke-width="2"/>
+      <g stroke="#2B2630" stroke-width="1.3">
+        <line x1="24" y1="22" x2="36" y2="34"/><line x1="36" y1="22" x2="24" y2="34"/>
+        <line x1="24" y1="34" x2="36" y2="46"/><line x1="36" y1="34" x2="24" y2="46"/>
+        <line x1="25" y1="46" x2="35" y2="58"/><line x1="35" y1="46" x2="25" y2="58"/>
+        <line x1="44" y1="22" x2="56" y2="34"/><line x1="56" y1="22" x2="44" y2="34"/>
+        <line x1="44" y1="34" x2="56" y2="46"/><line x1="56" y1="34" x2="44" y2="46"/>
+        <line x1="45" y1="46" x2="55" y2="58"/><line x1="55" y1="46" x2="45" y2="58"/>
+      </g>
+    `,
+      '#F5F0F7'
+    ),
+  },
+  {
+    id: 'ac_loose_socks',
+    tag: 'loose socks',
+    ja: 'ルーズソックス',
+    readings: ['るーずそっくす', 'ギャル', '靴下', 'loose socks'],
+    visualCategory: 'accessory',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M25 16 L35 16 L35 30 L25 30 Z" fill="${SKIN}" stroke="${INK}" stroke-width="1.6"/>
+      <path d="M45 16 L55 16 L55 30 L45 30 Z" fill="${SKIN}" stroke="${INK}" stroke-width="1.6"/>
+      <path d="M22 30 Q30 34 38 30 L40 54 Q30 58 20 54 Z" fill="#FFFDF9" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M42 30 Q50 34 58 30 L60 54 Q50 58 40 54 Z" fill="#FFFDF9" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M22 39 Q30 43 38 39 M21 47 Q30 51 39 47 M42 39 Q50 43 58 39 M41 47 Q50 51 59 47" fill="none" stroke="#C7BEB2" stroke-width="1.6"/>
+      <ellipse cx="30" cy="60" rx="10" ry="5" fill="#6B4226" stroke="${INK}" stroke-width="2"/>
+      <ellipse cx="50" cy="60" rx="10" ry="5" fill="#6B4226" stroke="${INK}" stroke-width="2"/>
+    `,
+      '#FAF4EB'
+    ),
+  },
+  {
+    id: 'ac_leg_warmers',
+    tag: 'leg warmers',
+    ja: 'レッグウォーマー',
+    readings: ['れっぐうぉーまー', '足元', '靴下', 'leg warmers'],
+    visualCategory: 'accessory',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M23 22 L37 22 L40 60 L20 60 Z" fill="#F2E4EC" stroke="${INK}" stroke-width="2.1" stroke-linejoin="round"/>
+      <path d="M43 22 L57 22 L60 60 L40 60 Z" fill="#F2E4EC" stroke="${INK}" stroke-width="2.1" stroke-linejoin="round"/>
+      <line x1="28" y1="24" x2="26" y2="58" stroke="#D1B2C3" stroke-width="1.8"/>
+      <line x1="33" y1="24" x2="34" y2="58" stroke="#D1B2C3" stroke-width="1.8"/>
+      <line x1="48" y1="24" x2="46" y2="58" stroke="#D1B2C3" stroke-width="1.8"/>
+      <line x1="53" y1="24" x2="54" y2="58" stroke="#D1B2C3" stroke-width="1.8"/>
+    `,
+      '#FCF3F7'
+    ),
+  },
+  {
+    id: 'ac_platform_shoes',
+    tag: 'platform footwear',
+    ja: '厚底靴',
+    readings: ['あつぞこぐつ', '厚底', '厚底ブーツ', '厚底スニーカー', 'platform footwear', 'platform shoes'],
+    visualCategory: 'accessory',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M22 22 L42 22 L44 40 L60 44 C64 46 64 52 60 52 L20 52 Z" fill="#2F2B35" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <rect x="18" y="52" width="44" height="12" rx="3" fill="#1E1B24" stroke="${INK}" stroke-width="2.2"/>
+      <line x1="24" y1="58" x2="56" y2="58" stroke="#5A5366" stroke-width="2" stroke-dasharray="4 3"/>
+      <rect x="34" y="34" width="12" height="5" rx="1" fill="#D4DCE4" stroke="${INK}" stroke-width="1.3"/>
+    `,
+      '#F2EFF6'
+    ),
+  },
+  {
+    id: 'ac_round_glasses',
+    tag: 'round eyewear',
+    ja: '丸メガネ',
+    readings: ['まるめがね', '丸眼鏡', 'ラウンド眼鏡', 'round eyewear', 'round glasses'],
+    visualCategory: 'accessory',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <circle cx="25" cy="42" r="12" fill="#EBF7FC" stroke="#7A5B3E" stroke-width="2.6"/>
+      <circle cx="55" cy="42" r="12" fill="#EBF7FC" stroke="#7A5B3E" stroke-width="2.6"/>
+      <path d="M37 41 Q40 37 43 41" fill="none" stroke="#7A5B3E" stroke-width="2.4"/>
+      <path d="M19 36 L24 41 M49 36 L54 41" stroke="#FFFDF8" stroke-width="2" stroke-linecap="round"/>
+    `,
+      '#FAF5EC'
+    ),
+  },
+  {
+    id: 'ac_casquette',
+    tag: 'newsboy cap',
+    ja: 'キャスケット',
+    readings: ['きゃすけっと', 'ハンチング帽', '帽子', 'newsboy cap', 'casquette'],
+    visualCategory: 'accessory',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M16 48 C14 24 62 22 62 46 Z" fill="#7D5A44" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M40 46 Q56 44 68 50 Q56 56 38 50 Z" fill="#5E4230" stroke="${INK}" stroke-width="2.1" stroke-linejoin="round"/>
+      <path d="M38 26 Q34 36 32 46 M40 26 Q46 36 48 46" fill="none" stroke="#5E4230" stroke-width="1.5"/>
+      <circle cx="39" cy="25" r="2.5" fill="#5E4230" stroke="${INK}" stroke-width="1.4"/>
+    `,
+      '#F8F1EA'
+    ),
+  },
+  {
+    id: 'ac_tote_bag',
+    tag: 'tote bag',
+    ja: 'トートバッグ',
+    readings: ['とーとばっぐ', 'カバン', 'バッグ', 'tote bag'],
+    visualCategory: 'accessory',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M29 30 C29 14 51 14 51 30" fill="none" stroke="#A67B4B" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M20 30 L60 30 L57 65 L23 65 Z" fill="#F6EBD8" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <rect x="30" y="42" width="20" height="12" rx="2" fill="#E8D2B0" stroke="${INK}" stroke-width="1.5"/>
+    `,
+      '#FAF4EB'
+    ),
+  },
+  {
     id: 'ac_umbrella',
     tag: 'umbrella',
     ja: '傘',

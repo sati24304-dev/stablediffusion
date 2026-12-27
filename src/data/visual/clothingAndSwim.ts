@@ -287,9 +287,9 @@ export const CLOTHING_ITEMS: VisualTagItem[] = [
   },
   {
     id: 'cl_off_shoulder',
-    tag: 'off shoulder',
+    tag: 'off-shoulder',
     ja: 'オフショルダー',
-    readings: ['おふしょる', '肩出し', 'オフショル', 'off shoulder'],
+    readings: ['おふしょるだー', 'おふしょる', '肩出し', 'オフショル', 'off-shoulder', 'off shoulder'],
     visualCategory: 'clothing',
     promptCategory: 'clothing',
     svg: svgWrap(
@@ -519,6 +519,171 @@ export const CLOTHING_ITEMS: VisualTagItem[] = [
       <line x1="40" y1="20" x2="40" y2="65" stroke="${INK}" stroke-width="1.9"/>
       <rect x="29" y="31" width="8" height="8" rx="1" fill="#3F6791" stroke="#E5B769" stroke-width="1.4"/>
       <rect x="43" y="31" width="8" height="8" rx="1" fill="#3F6791" stroke="#E5B769" stroke-width="1.4"/>
+    `,
+      '#EDF4FA'
+    ),
+  },
+  {
+    id: 'cl_jirai_kei',
+    tag: 'jirai kei',
+    ja: '地雷系',
+    readings: ['じらいけい', '地雷系ファッション', '量産型', '地雷女子', 'jirai kei'],
+    visualCategory: 'clothing',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M22 22 L33 17 L47 17 L58 22 L62 42 L52 44 L51 50 L29 50 L28 44 L18 42 Z" fill="#F8C6D8" stroke="${INK}" stroke-width="2.1" stroke-linejoin="round"/>
+      <path d="M32 17 L40 28 L48 17 Z" fill="#FFFDF9" stroke="${INK}" stroke-width="1.5"/>
+      <path d="M33 27 L47 27 L40 34 Z" fill="#2A242D" stroke="${INK}" stroke-width="1.5"/>
+      <circle cx="40" cy="30" r="2.2" fill="#E3557A"/>
+      <path d="M27 46 L53 46 L60 66 L20 66 Z" fill="#2A242D" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <line x1="34" y1="46" x2="31" y2="66" stroke="#524659" stroke-width="1.5"/>
+      <line x1="46" y1="46" x2="49" y2="66" stroke="#524659" stroke-width="1.5"/>
+      <path d="M21 66 Q27 70 33 66 Q40 70 47 66 Q53 70 59 66" fill="none" stroke="#FFFDF9" stroke-width="2.2"/>
+    `,
+      '#FCEFF4'
+    ),
+  },
+  {
+    id: 'cl_ryousangata',
+    tag: 'ryousangata',
+    ja: '量産型',
+    readings: ['りょうさんがた', '量産型ファッション', '地雷系', 'ガーリー', 'ryousangata'],
+    visualCategory: 'clothing',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M22 22 L33 17 L47 17 L58 22 L62 42 L52 44 L51 50 L29 50 L28 44 L18 42 Z" fill="#FFFDF9" stroke="${INK}" stroke-width="2.1" stroke-linejoin="round"/>
+      <path d="M34 25 L46 25 L40 32 Z" fill="#F29AB8" stroke="${INK}" stroke-width="1.5"/>
+      <path d="M28 45 L52 45 L59 66 L21 66 Z" fill="#F5B5CA" stroke="${INK}" stroke-width="2.1" stroke-linejoin="round"/>
+      <line x1="32" y1="22" x2="32" y2="46" stroke="#F5B5CA" stroke-width="3.2"/>
+      <line x1="48" y1="22" x2="48" y2="46" stroke="#F5B5CA" stroke-width="3.2"/>
+      <circle cx="32" cy="45" r="2" fill="#FFFDF9" stroke="${INK}" stroke-width="1.2"/>
+      <circle cx="48" cy="45" r="2" fill="#FFFDF9" stroke="${INK}" stroke-width="1.2"/>
+    `,
+      '#FDF2F6'
+    ),
+  },
+  {
+    id: 'cl_streetwear',
+    tag: 'streetwear',
+    ja: 'ストリート系',
+    readings: ['すとりーとけい', 'ストリートファッション', 'オーバーサイズ', 'streetwear'],
+    visualCategory: 'clothing',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M18 22 L32 16 L48 16 L62 22 L67 52 L56 54 L54 66 L26 66 L24 54 L13 52 Z" fill="#3B4252" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M26 20 L33 20 L33 66 L26 66 Z" fill="#E87A5D" opacity="0.9"/>
+      <rect x="37" y="34" width="13" height="10" rx="2" fill="#F2C85B" stroke="${INK}" stroke-width="1.5"/>
+      <line x1="36" y1="20" x2="36" y2="30" stroke="#FFFDF8" stroke-width="2"/>
+      <line x1="44" y1="20" x2="44" y2="30" stroke="#FFFDF8" stroke-width="2"/>
+    `,
+      '#EEF1F6'
+    ),
+  },
+  {
+    id: 'cl_techwear',
+    tag: 'techwear',
+    ja: 'テックウェア',
+    readings: ['てっくうぇあ', 'サイバー', '機能性ファッション', 'techwear'],
+    visualCategory: 'clothing',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M20 22 L33 15 L47 15 L60 22 L64 52 L54 54 L52 66 L28 66 L26 54 L16 52 Z" fill="#252932" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <line x1="40" y1="16" x2="40" y2="66" stroke="#5CE1E6" stroke-width="2"/>
+      <path d="M27 36 L53 36 M28 48 L52 48" stroke="#525C6E" stroke-width="3"/>
+      <rect x="36" y="33" width="8" height="6" rx="1" fill="#5CE1E6" stroke="${INK}" stroke-width="1.2"/>
+    `,
+      '#EAF2F5'
+    ),
+  },
+  {
+    id: 'cl_crop_top',
+    tag: 'crop top',
+    ja: 'へそ出し・クロップド丈',
+    readings: ['へそだし', 'くろっぷど', 'クロップド丈', 'ショート丈', 'crop top', 'midriff'],
+    visualCategory: 'clothing',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M28 44 L52 44 L52 60 L28 60 Z" fill="${SKIN}" stroke="${INK}" stroke-width="1.6"/>
+      <circle cx="40" cy="52" r="1.4" fill="${INK}"/>
+      <path d="M22 20 L33 16 Q40 21 47 16 L58 20 L63 34 L54 36 L52 44 L28 44 L26 36 L17 34 Z" fill="#E87A88" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <rect x="27" y="58" width="26" height="9" rx="1" fill="#4E79A7" stroke="${INK}" stroke-width="2"/>
+    `,
+      '#FDF2F4'
+    ),
+  },
+  {
+    id: 'cl_leather_jacket',
+    tag: 'leather jacket',
+    ja: 'ライダースジャケット',
+    readings: ['らいだーす', 'れざーじゃけっと', '革ジャン', 'パンク', 'leather jacket'],
+    visualCategory: 'clothing',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M20 22 L33 16 L47 16 L60 22 L64 50 L54 52 L53 64 L27 64 L26 52 L16 50 Z" fill="#2B2C30" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <polygon points="32,17 40,34 27,28" fill="#444750" stroke="${INK}" stroke-width="1.5"/>
+      <polygon points="48,17 40,34 53,28" fill="#444750" stroke="${INK}" stroke-width="1.5"/>
+      <line x1="44" y1="24" x2="38" y2="63" stroke="#D4DCE4" stroke-width="2" stroke-dasharray="3 2"/>
+      <rect x="27" y="57" width="26" height="5" fill="#1E1F22" stroke="#D4DCE4" stroke-width="1.2"/>
+    `,
+      '#EEF0F3'
+    ),
+  },
+  {
+    id: 'cl_trench_coat',
+    tag: 'trench coat',
+    ja: 'トレンチコート',
+    readings: ['とれんちこーと', 'コート', 'オフィスカジュアル', 'trench coat'],
+    visualCategory: 'clothing',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <path d="M21 20 L33 15 L47 15 L59 20 L63 48 L54 50 L57 67 L23 67 L26 50 L17 48 Z" fill="#D9BC91" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M33 15 L40 31 L47 15 Z" fill="#FFFDF8" stroke="${INK}" stroke-width="1.5"/>
+      <rect x="25" y="42" width="30" height="5" fill="#B89464" stroke="${INK}" stroke-width="1.6"/>
+      <circle cx="35" cy="34" r="1.7" fill="#6E4E2E"/><circle cx="45" cy="34" r="1.7" fill="#6E4E2E"/>
+      <circle cx="35" cy="52" r="1.7" fill="#6E4E2E"/><circle cx="45" cy="52" r="1.7" fill="#6E4E2E"/>
+    `,
+      '#FAF4EA'
+    ),
+  },
+  {
+    id: 'cl_pleated_skirt',
+    tag: 'pleated skirt',
+    ja: 'プリーツスカート',
+    readings: ['ぷりーつすかーと', 'ミニスカート', 'スカート', 'pleated skirt'],
+    visualCategory: 'clothing',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <rect x="26" y="20" width="28" height="7" rx="2" fill="#3B5998" stroke="${INK}" stroke-width="2"/>
+      <path d="M26 27 L54 27 L64 62 L16 62 Z" fill="#4A6EB0" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <line x1="32" y1="27" x2="26" y2="62" stroke="${INK}" stroke-width="1.7"/>
+      <line x1="40" y1="27" x2="40" y2="62" stroke="${INK}" stroke-width="1.7"/>
+      <line x1="48" y1="27" x2="54" y2="62" stroke="${INK}" stroke-width="1.7"/>
+    `,
+      '#EDF3FA'
+    ),
+  },
+  {
+    id: 'cl_overalls',
+    tag: 'overalls',
+    ja: 'サロペット・オーバーオール',
+    readings: ['さろぺっと', 'おーばーおーる', 'デニム', 'overalls', 'salopette'],
+    visualCategory: 'clothing',
+    promptCategory: 'clothing',
+    svg: svgWrap(
+      `
+      <line x1="31" y1="15" x2="31" y2="28" stroke="#4E79A7" stroke-width="4" stroke-linecap="round"/>
+      <line x1="49" y1="15" x2="49" y2="28" stroke="#4E79A7" stroke-width="4" stroke-linecap="round"/>
+      <path d="M27 26 L53 26 L55 66 L43 66 L40 50 L37 66 L25 66 Z" fill="#5A8AC0" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>
+      <rect x="33" y="31" width="14" height="9" rx="1.5" fill="#4773A6" stroke="${INK}" stroke-width="1.5"/>
+      <circle cx="31" cy="27" r="2" fill="#F2C85B"/><circle cx="49" cy="27" r="2" fill="#F2C85B"/>
     `,
       '#EDF4FA'
     ),

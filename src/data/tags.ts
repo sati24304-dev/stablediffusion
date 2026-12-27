@@ -5,6 +5,7 @@ import { ARCHETYPES_AND_ROLES_TAGS } from './catalog/archetypesAndRoles';
 import { BACKGROUND_TAGS } from './catalog/background';
 import { BUILDINGS_FURNITURE_AND_ITEMS_TAGS } from './catalog/buildingsFurnitureAndItems';
 import { CAMERA_AND_SITUATIONS_TAGS } from './catalog/cameraAndSituations';
+import { CAMPING_AND_MOUNTAINEERING_TAGS } from './catalog/campingAndMountaineering';
 import { CHARACTER_TAGS } from './catalog/character';
 import { CLASSICAL_AND_TRADITIONAL_ART_TAGS } from './catalog/classicalAndTraditionalArt';
 import { CLOTHING_TAGS } from './catalog/clothing';
@@ -12,19 +13,28 @@ import { CURRENCY_AND_MONEY_TAGS } from './catalog/currencyAndMoney';
 import { DINOSAURS_AND_BUTTERFLIES_TAGS } from './catalog/dinosaursAndButterflies';
 import { ENCYCLOPEDIA_GENERAL_TAGS } from './catalog/encyclopediaGeneral';
 import { EVERYDAY_LIFE_TAGS } from './catalog/everydayLife';
+import { FAMILY_AND_KINSHIP_TAGS } from './catalog/familyAndKinship';
 import { FANTASY_SCIFI_AND_ROLES_TAGS } from './catalog/fantasyScifiAndRoles';
+import { FASHION_AND_LEGWEAR_TAGS } from './catalog/fashionAndLegwear';
 import { FASHION_POSE_AND_STYLE_TAGS } from './catalog/fashionPoseAndStyle';
 import { FOOD_AND_DRINK_TAGS } from './catalog/foodAndDrink';
 import { GAMES_SPORTS_AND_PLAY_TAGS } from './catalog/gamesSportsAndPlay';
 import { HAND_GESTURES_TAGS } from './catalog/handGestures';
+import { HOUSEHOLD_AND_LIGHTING_TAGS } from './catalog/householdAndLighting';
 import { MEDICAL_AND_SCIENCE_TAGS } from './catalog/medicalAndScience';
 import { MEGA_DICTIONARY_TAGS } from './catalog/megaDictionary';
 import { OCCUPATIONS_TAGS } from './catalog/occupations';
+import { PC_AND_TOILET_TAGS } from './catalog/pcAndToilet';
+import { PESTS_AND_INSECTS_TAGS } from './catalog/pestsAndInsects';
 import { PLANTS_AND_FOOD_TAGS } from './catalog/plantsAndFood';
 import { POSE_TAGS } from './catalog/pose';
 import { QUALITY_TAGS } from './catalog/quality';
+import { ROAD_SIGNS_AND_TRAFFIC_TAGS } from './catalog/roadSignsAndTraffic';
+import { SECURITY_AND_PEST_CONTROL_TAGS } from './catalog/securityAndPestControl';
+import { TOILETRIES_AND_BATH_TAGS } from './catalog/toiletriesAndBath';
 import { VEHICLES_NATURE_AND_HOBBIES_TAGS } from './catalog/vehiclesNatureAndHobbies';
 import { WEATHER_AND_SEASONS_TAGS } from './catalog/weatherAndSeasons';
+import { WORKING_VEHICLES_AND_RAILWAYS_TAGS } from './catalog/workingVehiclesAndRailways';
 import { WORLD_CUISINE_AND_SWEETS_TAGS } from './catalog/worldCuisineAndSweets';
 import { YOKAI_AND_CRYPTIDS_TAGS } from './catalog/yokaiAndCryptids';
 
@@ -191,6 +201,16 @@ function buildUniqueTagDatabase(lists: TagEntry[][]): TagEntry[] {
 }
 
 export const TAG_DATABASE: TagEntry[] = buildUniqueTagDatabase([
+  FASHION_AND_LEGWEAR_TAGS,
+  ROAD_SIGNS_AND_TRAFFIC_TAGS,
+  WORKING_VEHICLES_AND_RAILWAYS_TAGS,
+  CAMPING_AND_MOUNTAINEERING_TAGS,
+  SECURITY_AND_PEST_CONTROL_TAGS,
+  HOUSEHOLD_AND_LIGHTING_TAGS,
+  PESTS_AND_INSECTS_TAGS,
+  PC_AND_TOILET_TAGS,
+  TOILETRIES_AND_BATH_TAGS,
+  FAMILY_AND_KINSHIP_TAGS,
   OCCUPATIONS_TAGS,
   HAND_GESTURES_TAGS,
   DINOSAURS_AND_BUTTERFLIES_TAGS,
